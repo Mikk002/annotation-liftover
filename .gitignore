@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local backups / scratch
+.bak/
+*.bak
+*.bak_*
+*.orig
+*.rej
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*~
+
+# Logs and temp
+*.log
+*.tmp
+tmp/
